@@ -1,0 +1,25 @@
+# ScanNetv2 Visualization Dependencies
+
+# Core dependencies
+numpy>=1.24.0
+opencv-python>=4.8.0
+opencv-contrib-python>=4.8.0
+
+# 3D visualization
+viser>=0.2.23
+trimesh>=4.0.0
+
+# Data processing
+Pillow>=10.0.0
+scipy>=1.11.0
+
+# Optional: for CUDA acceleration
+# cupy-cuda11x>=12.0.0  # Replace 11x with your CUDA version (e.g., cupy-cuda118)
+# numba>=0.58.0
+
+# Optional: for performance profiling
+# tqdm>=4.66.0
+
+# Optional: for advanced visualization
+# matplotlib>=3.8.0
+# open3d>=0.18.0

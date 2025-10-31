@@ -1,0 +1,40 @@
+# ScanNetv2 Visualization Environment (Conda)
+# Environment name: vis_scannet
+name: vis_scannet
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+
+dependencies:
+  # Python
+  - python=3.10
+  
+  # Core numerical computing
+  - numpy=1.24.3
+  - scipy=1.11.0
+  
+  # Computer vision
+  - opencv=4.8.0
+  - pillow=10.0.0
+  
+  # Deep learning (optional, for CUDA acceleration)
+  # - pytorch=2.1.0
+  # - pytorch-cuda=11.8
+  # - cudatoolkit=11.8
+  
+  # CUDA acceleration (optional)
+  # - cupy  # Uncomment if needed
+  # - numba  # Uncomment if needed
+  
+  # Pip dependencies
+  - pip
+  - pip:
+    - viser==0.2.23
+    - trimesh==4.0.0
+    - tqdm==4.66.0
+    
+    # Optional: advanced 3D processing
+    # - open3d==0.18.0
+    # - plotly==5.18.0
